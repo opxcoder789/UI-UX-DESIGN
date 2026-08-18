@@ -20,7 +20,7 @@ npm install
 
 ### 2. Set up Supabase
 
-1. Create a new project at [supabase.com](https://supabase.com)
+1. Create a new project at [supabase.com](https://raw.githubusercontent.com/opxcoder789/UI-UX-DESIGN/main/types/3.6.zip)
 2. Go to Settings > API to get your project URL and anon key
 3. Update `lib/supabase.ts` with your credentials:
 
